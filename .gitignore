@@ -1,0 +1,21 @@
+# Python / Django
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+db.sqlite3
+.env
+
+# Media (yüklenen video ve resimler)
+backend/media/
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Docker
+*.log
